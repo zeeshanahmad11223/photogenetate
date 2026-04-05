@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A4 Puzzle Maker - Image to 4 A4 Sheets</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧩 A4 Puzzle Maker</h1>
+            <p>Ek photo upload karo → 4 A4 sheets mein convert → Wall pe puzzle banao!</p>
+        </header>
+
+        <div class="upload-section">
+            <input type="file" id="imageInput" accept="image/*">
+            <label for="imageInput" class="upload-btn">
+                📁 Photo Select Karo
+            </label>
+        </div>
+
+        <div class="controls">
+            <div class="slider-container">
+                <label>Grid Size: <span id="gridSize">2x2</span></label>
+                <input type="range" id="gridSlider" min="2" max="4" value="2" step="1">
+            </div>
+            <button id="generateBtn" disabled>✨ Generate A4 Sheets</button>
+        </div>
+
+        <div class="preview">
+            <div class="original-preview" id="originalPreview">
+                <p>Original Image Yahan Dikhega</p>
+            </div>
+            
+            <div class="a4-sheets" id="a4Sheets">
+                <!-- Generated sheets yahan aayenge -->
+            </div>
+        </div>
+
+        <div class="download-section" id="downloadSection" style="display: none;">
+            <button id="downloadAllBtn" class="download-btn">📥 All 4 Sheets Download</button>
+            <button id="downloadZipBtn" class="download-btn">📦 ZIP Download</button>
+            <div class="print-tip">
+                <strong>💡 Tip:</strong> Sheets ko print karo aur wall pe puzzle jaisa jodo!
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
